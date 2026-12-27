@@ -1,6 +1,6 @@
 import Button from '../components/Button';
+import ContactList from '../components/ContactList';
 import Label from '../components/Label';
-import RuntimeSchematic from '../components/RuntimeSchematic';
 
 export default function Hero() {
   return (
@@ -26,7 +26,7 @@ export default function Hero() {
           </div>
         </div>
         <div className="border-line lg:col-span-5 lg:border-l lg:pl-8">
-          <RuntimeSchematic />
+          <ContactList />
         </div>
       </div>
     </section>
