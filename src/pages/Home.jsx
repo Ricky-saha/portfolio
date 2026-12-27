@@ -7,7 +7,7 @@ import Notes from '../sections/Notes';
 import SelectedWork from '../sections/SelectedWork';
 
 export default function Home() {
-  useDocumentTitle('Ricky Saha — Systems & AI Engineer');
+  useDocumentTitle('Ricky Saha — Software Engineer');
   return (
     <>
       <Hero />
