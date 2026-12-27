@@ -1,4 +1,3 @@
-import portrait from '../assets/portrait.jpg';
 import Label from '../components/Label';
 import RowList from '../components/RowList';
 import SectionHeading from '../components/SectionHeading';
@@ -17,14 +16,6 @@ export default function About() {
       <div className="shell grid gap-10 py-16 lg:grid-cols-12 lg:gap-8 lg:py-24">
         <div className="flex flex-col gap-6 lg:col-span-4">
           <SectionHeading label="03 / About" title="Engineer first, builder by habit." />
-          <img
-            src={portrait}
-            alt="Ricky Saha"
-            width="721"
-            height="900"
-            loading="lazy"
-            className="aspect-[4/5] w-full max-w-64 rounded-sm border border-line object-cover"
-          />
           <dl className="flex flex-col gap-3 border-t border-line pt-4">
             {facts.map(([label, value]) => (
               <div key={label}>

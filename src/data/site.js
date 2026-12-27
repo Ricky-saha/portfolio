@@ -21,25 +21,6 @@ export const navLinks = [
   { label: 'Contact', to: '/#contact', section: 'contact' },
 ];
 
-export const runtimeNodes = {
-  client: {
-    label: 'Client',
-    copy: 'Next.js SSR, Astro, and React interfaces, shipped through OIDC-authenticated GitHub Actions pipelines.',
-  },
-  microvm: {
-    label: 'MicroVM',
-    copy: 'Every user’s agent runs in an isolated Firecracker sandbox. Pre-warmed root disks cut cold boots by up to 2 minutes.',
-  },
-  litellm: {
-    label: 'LiteLLM',
-    copy: 'Issues temporary, usage-capped keys so raw provider API keys never enter user VMs.',
-  },
-  temporal: {
-    label: 'Temporal · MCP',
-    copy: 'Durable workflows with a 2 MB cap on every payload, paired with MCP over Streamable HTTP.',
-  },
-};
-
 export const disciplines = [
   {
     label: 'Sandboxed runtimes',
