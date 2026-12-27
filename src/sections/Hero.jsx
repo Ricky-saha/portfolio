@@ -13,11 +13,18 @@ export default function Hero() {
           <h1 className="font-display text-display-lg text-balance">
             Building software that thinks, isolates, and holds up in production.
           </h1>
-          <p className="max-w-prose text-body-lg text-pretty text-muted">
-            I’m Ricky Saha, a software engineer at Thirty Signals. I build AI agents and the systems that keep them running:
-            isolated microVMs, durable workflows, and deployment pipelines on AWS and Azure. I like owning a product all the
-            way from first idea to production.
-          </p>
+          <div className="flex max-w-prose flex-col gap-4 text-body-lg text-pretty text-muted">
+            <p>
+              I’m Ricky Saha, a Software Engineer at Thirty Signals, working across AI agents, infrastructure, DevOps, and
+              product engineering. I build AI-powered systems and work across the entire engineering stack — from building AI
+              infrastructure and cloud systems to developing scalable applications, managing DevOps, and handling end-to-end
+              deployments across cloud environments using Next.js, Temporal, AWS, and Azure.
+            </p>
+            <p>
+              I enjoy tackling complex engineering challenges and turning ideas into reliable, scalable, production-ready
+              products.
+            </p>
+          </div>
           <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:gap-4">
             <Button to="/#work">Explore selected work</Button>
             <Button to="/#contact" variant="secondary">
