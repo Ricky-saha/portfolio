@@ -29,7 +29,7 @@ const channels = [
     label: 'Phone',
     value: site.phone.label,
     href: site.phone.href,
-    icon: <Phone aria-hidden="true" className={iconClass} />,
+    icon: <Phone aria-hidden="true" className={`${iconClass} text-[#1a9c4b]`} />,
   },
 ];
 
@@ -44,7 +44,7 @@ export default function ContactList() {
               <Label>{label}</Label>
               <span className="py-1 text-body-md break-words tabular-nums group-hover:text-primary">{value}</span>
             </span>
-            <span className="shrink-0 text-muted group-hover:text-primary">{icon}</span>
+            <span className="shrink-0">{icon}</span>
           </SmartLink>
         </li>
       ))}
