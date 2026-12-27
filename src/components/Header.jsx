@@ -10,7 +10,7 @@ import SmartLink from './SmartLink';
 const sectionIds = navLinks.flatMap(({ section }) => section ?? []);
 
 const iconButton =
-  'inline-flex size-11 items-center justify-center rounded-sm border border-line bg-raised text-ink transition-colors duration-150 hover:border-ink md:size-9';
+  'inline-flex size-11 items-center justify-center rounded-sm bg-transparent text-muted transition-colors duration-150 hover:text-ink md:size-9';
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
