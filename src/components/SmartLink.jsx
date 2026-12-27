@@ -7,7 +7,7 @@ const isPlainClick = (e) => e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shi
 export default function SmartLink({ to, onClick, children, ...props }) {
   const { pathname } = useLocation();
 
-  // Files, such as the résumé PDF, are fetched by the browser and not the router.
+  // Files, such as the resume PDF, are fetched by the browser and not the router.
   const isRoute = to.startsWith('/') && !props.download && !props.target;
 
   if (!isRoute) {

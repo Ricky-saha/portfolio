@@ -37,7 +37,7 @@ export default function About() {
             Runner-up at HackInvoverse (900+ teams), and reached the Top 10 at HackWithMAIT 6.0 (3,000+ teams).
           </p>
           <SmartLink to="/resume" className="w-fit text-label-lg text-primary underline-offset-4 hover:underline">
-            Full experience and résumé →
+            Full experience and resume →
           </SmartLink>
 
           <div className="mt-2 flex flex-col gap-4 border-t border-line pt-6">

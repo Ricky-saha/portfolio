@@ -6,7 +6,7 @@ const MIN_ZOOM = 0.6;
 const MAX_ZOOM = 2.5;
 const clampZoom = (zoom) => Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, Number(zoom.toFixed(2))));
 
-// pdf.js is large, so it is only downloaded when the résumé page is opened.
+// pdf.js is large, so it is only downloaded when the resume page is opened.
 async function openPdf(src) {
   const [pdfjs, worker] = await Promise.all([
     import('pdfjs-dist'),
@@ -44,7 +44,7 @@ function PdfPage({ pdf, pageNumber, zoom, width }) {
 
     // Cancelling an in-flight render rejects its promise, which is expected.
     render().catch((error) => {
-      if (!cancelled) console.error('Could not render résumé page', error);
+      if (!cancelled) console.error('Could not render resume page', error);
     });
 
     return () => {
@@ -128,7 +128,7 @@ export default function ResumeViewer({ src, fileName }) {
               ))}
             </div>
           ) : (
-            <p className="flex min-h-64 items-center justify-center text-body-md text-muted">Loading résumé…</p>
+            <p className="flex min-h-64 items-center justify-center text-body-md text-muted">Loading resume…</p>
           )}
         </div>
       </div>
