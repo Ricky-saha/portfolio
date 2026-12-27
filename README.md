@@ -13,10 +13,10 @@ npm run build    # production build in dist/
 
 ## Where things live
 
-- `src/data/` — all copy: projects, case studies, résumé, links
+- `src/data/` — all copy: projects, case studies, resume, links
 - `src/index.css` — colour, type, and theme tokens (light and dark)
 - `src/sections/` — home page sections
-- `src/pages/` — home, case study, résumé, and 404 routes
+- `src/pages/` — home, case study, resume, and 404 routes
 - `src/components/diagrams/` — architecture diagrams, keyed by case study slug
 
 To add a case study, add an entry to `src/data/caseStudies.js` and `src/data/work.js`, then register its diagram in `src/components/diagrams/index.js`.

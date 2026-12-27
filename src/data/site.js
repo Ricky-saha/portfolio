@@ -17,7 +17,7 @@ export const navLinks = [
   { label: 'Work', to: '/#work', section: 'work' },
   { label: 'About', to: '/#about', section: 'about' },
   { label: 'Notes', to: '/#notes', section: 'notes' },
-  { label: 'Résumé', to: '/resume' },
+  { label: 'Resume', to: '/resume' },
   { label: 'Contact', to: '/#contact', section: 'contact' },
 ];
 

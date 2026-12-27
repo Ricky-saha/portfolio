@@ -22,12 +22,12 @@ function Block({ title, children }) {
 }
 
 export default function Resume() {
-  useDocumentTitle('Résumé — Ricky Saha');
+  useDocumentTitle('Resume — Ricky Saha');
 
   return (
     <>
       <div className="shell flex flex-col items-start gap-4 py-12 lg:py-16">
-        <h1 className="font-display text-display-lg">Résumé</h1>
+        <h1 className="font-display text-display-lg">Resume</h1>
         <p className="max-w-prose text-body-lg text-pretty text-muted">
           Experience, education, and tools, with the original PDF at the end of the page.
         </p>
